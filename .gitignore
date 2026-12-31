@@ -1,0 +1,9 @@
+_raw/
+.venv/
+__pycache__/
+*.pyc
+.coverage
+htmlcov/
+.pytest_cache/
+results/analysis_v2.json
+results/fig_order_vs_requery.*

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Answer-order versus re-query noise on MMLU across 12 models"
+type: software
+authors:
+  - family-names: Dubasi
+    given-names: Pavan Kumar
+    orcid: "https://orcid.org/0009-0006-1060-4598"
+version: "1.0.0"
+# doi: add the Zenodo concept DOI here after the first release
+keywords:
+  - "MMLU"
+  - "answer order"
+  - "evaluation noise"
+  - "re-query"
+  - "benchmark reliability"
+abstract: "Owner to write."
